@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    background-color: black;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+nav>.left-nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    color: rgb(255, 255, 8);
+    width: 100%;
+
+}
+
+.left-nav>img {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    padding: 2px;
+    margin-left: 20px;
+}
+
+.left-nav>h3 {
+    font-size: 18px;
+    margin-left: 20px;
+    cursor: pointer;
+    letter-spacing: 2px;
+}
+
+.left-nav>h3:hover {
+    color: black;
+}
+
+.middle-nav{
+    width: 100%;
+}
+
+.middle-nav > a{
+    text-decoration: none;
+    color: yellow;
+    font-size: 18px;
+    padding: 10px;
+    margin-left: 30px;
+    letter-spacing: 3px;
+}
+
+.middle-nav > a:hover{
+    color: black;
+}
+
+
+/* cards styling  */
+
+.services-section {
+  padding: 80px 20px;
+  background: #111;
+  font-family: 'Arial', sans-serif;
+  text-align: center;
+}
+
+.services-header h2 {
+  font-size: 36px;
+  color:yellow;
+  margin-bottom: 10px;
+}
+
+.services-header p {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 50px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  justify-items: center;
+}
+
+.service-card {
+  background: linear-gradient(135deg, #ffffff, #e6f0ff);
+  border-radius: 20px;
+  padding: 30px 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: center;
+  width: 100%;
+  max-width: 320px;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.service-img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  margin-bottom: 20px;
+}
+
+.service-card h3 {
+  font-size: 22px;
+  color: #1e90ff;
+  margin-bottom: 15px;
+}
+
+.service-card p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.interestBtn {
+  padding: 12px 25px;
+  background: black;
+  color: yellow;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.interestBtn:hover {
+  background: white;
+  transform: scale(1.05);
+}

@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    background-color: black;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+nav>.left-nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    color: rgb(255, 255, 8);
+    width: 100%;
+
+}
+
+.left-nav>img {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    padding: 2px;
+    margin-left: 20px;
+}
+
+.left-nav>h3 {
+    font-size: 18px;
+    margin-left: 20px;
+    cursor: pointer;
+    letter-spacing: 2px;
+}
+
+.left-nav>h3:hover {
+    color: black;
+}
+
+.middle-nav{
+    width: 100%;
+}
+
+.middle-nav > a{
+    text-decoration: none;
+    color: yellow;
+    font-size: 18px;
+    padding: 10px;
+    margin-left: 30px;
+    letter-spacing: 3px;
+}
+
+.middle-nav > a:hover{
+    color: black;
+}
+
+/* Contact Section */
+#contact {
+  background: black;
+  padding: 60px 20px;
+  font-family: 'Arial', sans-serif;
+  text-align: center;
+}
+
+#contactTitle {
+  font-size: 32px;
+  margin-bottom: 10px;
+  margin-top: 10px;
+  color: yellow;
+}
+
+#contactDesc {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 40px;
+}
+
+#contactForm {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  color: white;
+}
+
+#contactForm label {
+  font-weight: bold;
+  text-align: left;
+  display: block;
+  margin-bottom: 5px;
+}
+
+#contactForm input,
+#contactForm textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  width: 100%;
+  box-sizing: border-box;
+  transition: border 0.3s;
+}
+
+#contactForm input:focus,
+#contactForm textarea:focus {
+  border-color: #1e90ff;
+  outline: none;
+}
+
+#submitBtn {
+  padding: 15px;
+  background: black;
+  color: yellow;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#submitBtn:hover {
+  background: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  #contact {
+    padding: 40px 15px;
+  }
+
+  #contactForm {
+    gap: 12px;
+  }
+}
